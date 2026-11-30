@@ -91,279 +91,6 @@
     "available": true
   },
   {
-    "name": "Смартфон RugOne Xever 8 Sand dune (256Gb)",
-    "vendor": "RugOne",
-    "priceText": "18999,00 UAH",
-    "picture": "https://storage.googleapis.com/dr_bckt/0a71c156-58ef-11f1-80b8-0050568715c8.jpg",
-    "available": true
-  },
-  {
-    "name": "Додаткова батарея EcoFlow STREAM AC Pro",
-    "vendor": "EcoFlow",
-    "priceText": "52999,00 UAH",
-    "picture": "https://storage.googleapis.com/dr_bckt/ccb8d6c8-e1fe-11f0-80ab-0050568715c8.jpg",
-    "available": true
-  },
-  {
-    "name": "Сумка 4L Scooter Hang bag",
-    "vendor": "Navee",
-    "priceText": "914,00 UAH",
-    "picture": "https://storage.googleapis.com/dr_bckt/c236cec5-58ed-11f1-80b8-0050568715c8.png",
-    "available": true
-  },
-  {
-    "name": "Сумка 4L Scooter Hang bag",
-    "vendor": "Navee",
-    "priceText": "914,00 UAH",
-    "picture": "https://storage.googleapis.com/dr_bckt/c236cec5-58ed-11f1-80b8-0050568715c8.png",
-    "available": true
-  },
-  {
-    "name": "Зарядна портативна електростанція EcoFlow DELTA 3 PLUS (EcoFlow)",
-    "vendor": "EcoFlow",
-    "priceText": "52999,00 UAH",
-    "picture": "https://storage.googleapis.com/dr_bckt/41ddffec-daec-11f0-80ab-0050568715c8.jpg",
-    "available": true
-  },
-  {
-    "name": "Додатковий акумулятор EcoFLow DELTA Pro 3 Extra Battery",
-    "vendor": "EcoFlow",
-    "priceText": "153999,00 UAH",
-    "picture": "https://storage.googleapis.com/dr_bckt/55190705-d3ae-11f0-80a9-0050568715c8.jpg",
-    "available": true
-  },
-  {
-    "name": "Кабель підключення батарей до інвентора Power Kit ( LB-CONT-1.5m  EcoFlow LFP Battery Power Cable)",
-    "vendor": "EcoFlow",
-    "priceText": "7931,00 UAH",
-    "picture": "https://storage.googleapis.com/dr_bckt/52ddd34c-07ee-11f1-80ae-0050568715c8.png",
-    "available": true
-  },
-  {
-    "name": "Дзеркало заднього виду Rearview Mirror",
-    "vendor": "Navee",
-    "priceText": "426,00 UAH",
-    "picture": "https://storage.googleapis.com/dr_bckt/c236cdef-58ed-11f1-80b8-0050568715c8.png",
-    "available": true
-  },
-  {
-    "name": "Дзеркало заднього виду Rearview Mirror",
-    "vendor": "Navee",
-    "priceText": "426,00 UAH",
-    "picture": "https://storage.googleapis.com/dr_bckt/c236cdef-58ed-11f1-80b8-0050568715c8.png",
-    "available": true
-  },
-  {
-    "name": "Зарядна портативна електростанція EcoFlow DELTA 3 1000 Air",
-    "vendor": "EcoFlow",
-    "priceText": "28999,00 UAH",
-    "picture": "https://storage.googleapis.com/dr_bckt/5625c11a-5e95-11f1-80b8-0050568715c8.png",
-    "available": true
-  },
-  {
-    "name": "Зарядна портативна електростанція EcoFlow DELTA 3 1000 Air",
-    "vendor": "EcoFlow",
-    "priceText": "28999,00 UAH",
-    "picture": "https://storage.googleapis.com/dr_bckt/5625c11a-5e95-11f1-80b8-0050568715c8.png",
-    "available": true
-  },
-  {
-    "name": "Система енергонезалежності EcoFlow STREAM Ultra X",
-    "vendor": "EcoFlow",
-    "priceText": "81999,00 UAH",
-    "picture": "https://storage.googleapis.com/dr_bckt/033ef9aa-84d7-11f1-80ba-0050568715c8.png",
-    "available": true
-  },
-  {
-    "name": "Смартфон RugOne Xever 7",
-    "vendor": "RugOne",
-    "priceText": "20999,00 UAH",
-    "picture": "https://storage.googleapis.com/dr_bckt/79491c0d-58ee-11f1-80b8-0050568715c8.jpg",
-    "available": true
-  },
-  {
-    "name": "Смартфон RugOne Xever 7",
-    "vendor": "RugOne",
-    "priceText": "20999,00 UAH",
-    "picture": "https://storage.googleapis.com/dr_bckt/79491c0d-58ee-11f1-80b8-0050568715c8.jpg",
-    "available": true
-  },
-  {
-    "name": "Комплект водонепроникний AeroFlex Kit - AquaTex",
-    "vendor": "Hypershell",
-    "priceText": "8957,00 UAH",
-    "picture": "https://storage.googleapis.com/dr_bckt/e09d6e3c-5901-11f1-80b8-0050568715c8.png",
-    "available": true
-  },
-  {
-    "name": "Кондиціонер EcoFlow Wave 3",
-    "vendor": "EcoFlow",
-    "priceText": "55999,00 UAH",
-    "picture": "https://storage.googleapis.com/dr_bckt/d9245fc4-aff1-11f0-80a6-0050568715c8.png",
-    "available": true
-  },
-  {
-    "name": "Батарея для екзоскелету Standard Battery",
-    "vendor": "Hypershell",
-    "priceText": "4823,00 UAH",
-    "picture": "https://storage.googleapis.com/dr_bckt/a64c1c68-5902-11f1-80b8-0050568715c8.png",
-    "available": true
-  },
-  {
-    "name": "Інвертор гібридний EcoFlowPowerOcean-Inverter-P3-10kW-DE",
-    "vendor": "EcoFlow",
-    "priceText": "125999,00 UAH",
-    "picture": "",
-    "available": true
-  },
-  {
-    "name": "Зарядна станція для електромобіля Ecoflow PowerPulse EV Charger",
-    "vendor": "EcoFlow",
-    "priceText": "31999,00 UAH",
-    "picture": "https://storage.googleapis.com/dr_bckt/628db757-07ed-11f1-80ae-0050568715c8.jpg",
-    "available": true
-  },
-  {
-    "name": "Екзоскелет Hypershell X Carbon",
-    "vendor": "Hypershell",
-    "priceText": "58999,00 UAH",
-    "picture": "https://storage.googleapis.com/dr_bckt/5e4c0145-5901-11f1-80b8-0050568715c8.jpg",
-    "available": true
-  },
-  {
-    "name": "Сидіння для скутера NAVEE Scooter Seat（GT/ST）",
-    "vendor": "Navee",
-    "priceText": "6094,00 UAH",
-    "picture": "https://storage.googleapis.com/dr_bckt/e528c17e-58ed-11f1-80b8-0050568715c8.png",
-    "available": true
-  },
-  {
-    "name": "Сидіння для скутера NAVEE Scooter Seat（GT/ST）",
-    "vendor": "Navee",
-    "priceText": "6094,00 UAH",
-    "picture": "https://storage.googleapis.com/dr_bckt/e528c17e-58ed-11f1-80b8-0050568715c8.png",
-    "available": true
-  },
-  {
-    "name": "Розумна розетка EcoFlow Smart Plug EU ( EcoFlow)",
-    "vendor": "EcoFlow",
-    "priceText": "2213,00 UAH",
-    "picture": "https://storage.googleapis.com/dr_bckt/cb52728f-5f1f-11f1-80b8-0050568715c8.png",
-    "available": true
-  },
-  {
-    "name": "Комплект AeroFlex Kit- Nylon",
-    "vendor": "Hypershell",
-    "priceText": "6466,00 UAH",
-    "picture": "https://storage.googleapis.com/dr_bckt/2ef66aa7-59c6-11f1-80b8-0050568715c8.png",
-    "available": true
-  },
-  {
-    "name": "Екзоскелет Hypershell X Ultra",
-    "vendor": "Hypershell",
-    "priceText": "80999,00 UAH",
-    "picture": "https://storage.googleapis.com/dr_bckt/6c3190cb-5901-11f1-80b8-0050568715c8.jpg",
-    "available": true
-  },
-  {
-    "name": "Екзоскелет Hypershell X Ultra",
-    "vendor": "Hypershell",
-    "priceText": "80999,00 UAH",
-    "picture": "https://storage.googleapis.com/dr_bckt/6c3190cb-5901-11f1-80b8-0050568715c8.jpg",
-    "available": true
-  },
-  {
-    "name": "Мікроінвертор EcoFlow Stream 2",
-    "vendor": "EcoFlow",
-    "priceText": "9999,00 UAH",
-    "picture": "https://storage.googleapis.com/dr_bckt/f9320bd9-afec-11f0-80a6-0050568715c8.png",
-    "available": true
-  },
-  {
-    "name": "Електросамокат Navee G5 Pro",
-    "vendor": "Navee",
-    "priceText": "21999,00 UAH",
-    "picture": "https://storage.googleapis.com/dr_bckt/cf4d67f9-58ec-11f1-80b8-0050568715c8.png",
-    "available": true
-  },
-  {
-    "name": "Електросамокат Navee G5 Pro",
-    "vendor": "Navee",
-    "priceText": "21999,00 UAH",
-    "picture": "https://storage.googleapis.com/dr_bckt/cf4d67f9-58ec-11f1-80b8-0050568715c8.png",
-    "available": true
-  },
-  {
-    "name": "Зарядна станція EcoFlow DELTA 3 Max",
-    "vendor": "EcoFlow",
-    "priceText": "79999,00 UAH",
-    "picture": "https://storage.googleapis.com/dr_bckt/1b763c35-d56c-11f0-80aa-0050568715c8.png",
-    "available": true
-  },
-  {
-    "name": "Сонячна панель JW-HD108N 500W",
-    "vendor": "JOLYWOOD",
-    "priceText": "5300,00 UAH",
-    "picture": "",
-    "available": true
-  },
-  {
-    "name": "Автомобільна зарядна станція EcoFlow Alternator Charger",
-    "vendor": "EcoFlow",
-    "priceText": "10999,00 UAH",
-    "picture": "https://storage.googleapis.com/dr_bckt/3a7665ce-afe6-11f0-80a6-0050568715c8.jpg",
-    "available": true
-  },
-  {
-    "name": "Кабель для зєднання EcoFlow STREAM Parallel Cable",
-    "vendor": "EcoFlow",
-    "priceText": "1045,00 UAH",
-    "picture": "https://storage.googleapis.com/dr_bckt/29489c82-5f2b-11f1-80b8-0050568715c8.jpg",
-    "available": true
-  },
-  {
-    "name": "Літій-іонний акумулятор  Power Kits Battery 5120Wh - (EcoFlow)",
-    "vendor": "EcoFlow",
-    "priceText": "233999,00 UAH",
-    "picture": "https://storage.googleapis.com/dr_bckt/dae33e1a-b0d8-11f0-80a6-0050568715c8.jpg",
-    "available": true
-  },
-  {
-    "name": "Шолом Scooter Helmet (L)",
-    "vendor": "Navee",
-    "priceText": "1828,00 UAH",
-    "picture": "https://storage.googleapis.com/dr_bckt/6c1fee97-58ee-11f1-80b8-0050568715c8.png",
-    "available": true
-  },
-  {
-    "name": "Шолом Scooter Helmet (L)",
-    "vendor": "Navee",
-    "priceText": "1828,00 UAH",
-    "picture": "https://storage.googleapis.com/dr_bckt/6c1fee97-58ee-11f1-80b8-0050568715c8.png",
-    "available": true
-  },
-  {
-    "name": "Електросамокат Navee GT5 Pro",
-    "vendor": "Navee",
-    "priceText": "24999,00 UAH",
-    "picture": "https://storage.googleapis.com/dr_bckt/24becc8b-58ed-11f1-80b8-0050568715c8.png",
-    "available": true
-  },
-  {
-    "name": "Електросамокат Navee GT5 Pro",
-    "vendor": "Navee",
-    "priceText": "24999,00 UAH",
-    "picture": "https://storage.googleapis.com/dr_bckt/24becc8b-58ed-11f1-80b8-0050568715c8.png",
-    "available": true
-  },
-  {
-    "name": "Літій-іонний акумулятор Portable Air Conditioner-WAVE 2 Battery Pack(EcoFlow)",
-    "vendor": "EcoFlow",
-    "priceText": "55999,00 UAH",
-    "picture": "https://storage.googleapis.com/dr_bckt/e52ab139-aff1-11f0-80a6-0050568715c8.png",
-    "available": true
-  },
-  {
     "name": "Холодильник EcoFlow Glacier Classic 35L",
     "vendor": "EcoFlow",
     "priceText": "42999,00 UAH",
@@ -690,6 +417,279 @@
     "vendor": "EcoFlow",
     "priceText": "269999,00 UAH",
     "picture": "https://storage.googleapis.com/dr_bckt/05e324fc-0880-11f1-80ae-0050568715c8.jpg",
+    "available": true
+  },
+  {
+    "name": "Смартфон RugOne Xever 8 Sand dune (256Gb)",
+    "vendor": "RugOne",
+    "priceText": "18999,00 UAH",
+    "picture": "https://storage.googleapis.com/dr_bckt/0a71c156-58ef-11f1-80b8-0050568715c8.jpg",
+    "available": true
+  },
+  {
+    "name": "Додаткова батарея EcoFlow STREAM AC Pro",
+    "vendor": "EcoFlow",
+    "priceText": "52999,00 UAH",
+    "picture": "https://storage.googleapis.com/dr_bckt/ccb8d6c8-e1fe-11f0-80ab-0050568715c8.jpg",
+    "available": true
+  },
+  {
+    "name": "Сумка 4L Scooter Hang bag",
+    "vendor": "Navee",
+    "priceText": "914,00 UAH",
+    "picture": "https://storage.googleapis.com/dr_bckt/c236cec5-58ed-11f1-80b8-0050568715c8.png",
+    "available": true
+  },
+  {
+    "name": "Сумка 4L Scooter Hang bag",
+    "vendor": "Navee",
+    "priceText": "914,00 UAH",
+    "picture": "https://storage.googleapis.com/dr_bckt/c236cec5-58ed-11f1-80b8-0050568715c8.png",
+    "available": true
+  },
+  {
+    "name": "Зарядна портативна електростанція EcoFlow DELTA 3 PLUS (EcoFlow)",
+    "vendor": "EcoFlow",
+    "priceText": "52999,00 UAH",
+    "picture": "https://storage.googleapis.com/dr_bckt/41ddffec-daec-11f0-80ab-0050568715c8.jpg",
+    "available": true
+  },
+  {
+    "name": "Додатковий акумулятор EcoFLow DELTA Pro 3 Extra Battery",
+    "vendor": "EcoFlow",
+    "priceText": "153999,00 UAH",
+    "picture": "https://storage.googleapis.com/dr_bckt/55190705-d3ae-11f0-80a9-0050568715c8.jpg",
+    "available": true
+  },
+  {
+    "name": "Кабель підключення батарей до інвентора Power Kit ( LB-CONT-1.5m  EcoFlow LFP Battery Power Cable)",
+    "vendor": "EcoFlow",
+    "priceText": "7931,00 UAH",
+    "picture": "https://storage.googleapis.com/dr_bckt/52ddd34c-07ee-11f1-80ae-0050568715c8.png",
+    "available": true
+  },
+  {
+    "name": "Дзеркало заднього виду Rearview Mirror",
+    "vendor": "Navee",
+    "priceText": "426,00 UAH",
+    "picture": "https://storage.googleapis.com/dr_bckt/c236cdef-58ed-11f1-80b8-0050568715c8.png",
+    "available": true
+  },
+  {
+    "name": "Дзеркало заднього виду Rearview Mirror",
+    "vendor": "Navee",
+    "priceText": "426,00 UAH",
+    "picture": "https://storage.googleapis.com/dr_bckt/c236cdef-58ed-11f1-80b8-0050568715c8.png",
+    "available": true
+  },
+  {
+    "name": "Зарядна портативна електростанція EcoFlow DELTA 3 1000 Air",
+    "vendor": "EcoFlow",
+    "priceText": "28999,00 UAH",
+    "picture": "https://storage.googleapis.com/dr_bckt/5625c11a-5e95-11f1-80b8-0050568715c8.png",
+    "available": true
+  },
+  {
+    "name": "Зарядна портативна електростанція EcoFlow DELTA 3 1000 Air",
+    "vendor": "EcoFlow",
+    "priceText": "28999,00 UAH",
+    "picture": "https://storage.googleapis.com/dr_bckt/5625c11a-5e95-11f1-80b8-0050568715c8.png",
+    "available": true
+  },
+  {
+    "name": "Система енергонезалежності EcoFlow STREAM Ultra X",
+    "vendor": "EcoFlow",
+    "priceText": "81999,00 UAH",
+    "picture": "https://storage.googleapis.com/dr_bckt/033ef9aa-84d7-11f1-80ba-0050568715c8.png",
+    "available": true
+  },
+  {
+    "name": "Смартфон RugOne Xever 7",
+    "vendor": "RugOne",
+    "priceText": "20999,00 UAH",
+    "picture": "https://storage.googleapis.com/dr_bckt/79491c0d-58ee-11f1-80b8-0050568715c8.jpg",
+    "available": true
+  },
+  {
+    "name": "Смартфон RugOne Xever 7",
+    "vendor": "RugOne",
+    "priceText": "20999,00 UAH",
+    "picture": "https://storage.googleapis.com/dr_bckt/79491c0d-58ee-11f1-80b8-0050568715c8.jpg",
+    "available": true
+  },
+  {
+    "name": "Комплект водонепроникний AeroFlex Kit - AquaTex",
+    "vendor": "Hypershell",
+    "priceText": "8957,00 UAH",
+    "picture": "https://storage.googleapis.com/dr_bckt/e09d6e3c-5901-11f1-80b8-0050568715c8.png",
+    "available": true
+  },
+  {
+    "name": "Кондиціонер EcoFlow Wave 3",
+    "vendor": "EcoFlow",
+    "priceText": "55999,00 UAH",
+    "picture": "https://storage.googleapis.com/dr_bckt/d9245fc4-aff1-11f0-80a6-0050568715c8.png",
+    "available": true
+  },
+  {
+    "name": "Батарея для екзоскелету Standard Battery",
+    "vendor": "Hypershell",
+    "priceText": "4823,00 UAH",
+    "picture": "https://storage.googleapis.com/dr_bckt/a64c1c68-5902-11f1-80b8-0050568715c8.png",
+    "available": true
+  },
+  {
+    "name": "Інвертор гібридний EcoFlowPowerOcean-Inverter-P3-10kW-DE",
+    "vendor": "EcoFlow",
+    "priceText": "125999,00 UAH",
+    "picture": "",
+    "available": true
+  },
+  {
+    "name": "Зарядна станція для електромобіля Ecoflow PowerPulse EV Charger",
+    "vendor": "EcoFlow",
+    "priceText": "31999,00 UAH",
+    "picture": "https://storage.googleapis.com/dr_bckt/628db757-07ed-11f1-80ae-0050568715c8.jpg",
+    "available": true
+  },
+  {
+    "name": "Екзоскелет Hypershell X Carbon",
+    "vendor": "Hypershell",
+    "priceText": "58999,00 UAH",
+    "picture": "https://storage.googleapis.com/dr_bckt/5e4c0145-5901-11f1-80b8-0050568715c8.jpg",
+    "available": true
+  },
+  {
+    "name": "Сидіння для скутера NAVEE Scooter Seat（GT/ST）",
+    "vendor": "Navee",
+    "priceText": "6094,00 UAH",
+    "picture": "https://storage.googleapis.com/dr_bckt/e528c17e-58ed-11f1-80b8-0050568715c8.png",
+    "available": true
+  },
+  {
+    "name": "Сидіння для скутера NAVEE Scooter Seat（GT/ST）",
+    "vendor": "Navee",
+    "priceText": "6094,00 UAH",
+    "picture": "https://storage.googleapis.com/dr_bckt/e528c17e-58ed-11f1-80b8-0050568715c8.png",
+    "available": true
+  },
+  {
+    "name": "Розумна розетка EcoFlow Smart Plug EU ( EcoFlow)",
+    "vendor": "EcoFlow",
+    "priceText": "2213,00 UAH",
+    "picture": "https://storage.googleapis.com/dr_bckt/cb52728f-5f1f-11f1-80b8-0050568715c8.png",
+    "available": true
+  },
+  {
+    "name": "Комплект AeroFlex Kit- Nylon",
+    "vendor": "Hypershell",
+    "priceText": "6466,00 UAH",
+    "picture": "https://storage.googleapis.com/dr_bckt/2ef66aa7-59c6-11f1-80b8-0050568715c8.png",
+    "available": true
+  },
+  {
+    "name": "Екзоскелет Hypershell X Ultra",
+    "vendor": "Hypershell",
+    "priceText": "80999,00 UAH",
+    "picture": "https://storage.googleapis.com/dr_bckt/6c3190cb-5901-11f1-80b8-0050568715c8.jpg",
+    "available": true
+  },
+  {
+    "name": "Екзоскелет Hypershell X Ultra",
+    "vendor": "Hypershell",
+    "priceText": "80999,00 UAH",
+    "picture": "https://storage.googleapis.com/dr_bckt/6c3190cb-5901-11f1-80b8-0050568715c8.jpg",
+    "available": true
+  },
+  {
+    "name": "Мікроінвертор EcoFlow Stream 2",
+    "vendor": "EcoFlow",
+    "priceText": "9999,00 UAH",
+    "picture": "https://storage.googleapis.com/dr_bckt/f9320bd9-afec-11f0-80a6-0050568715c8.png",
+    "available": true
+  },
+  {
+    "name": "Електросамокат Navee G5 Pro",
+    "vendor": "Navee",
+    "priceText": "21999,00 UAH",
+    "picture": "https://storage.googleapis.com/dr_bckt/cf4d67f9-58ec-11f1-80b8-0050568715c8.png",
+    "available": true
+  },
+  {
+    "name": "Електросамокат Navee G5 Pro",
+    "vendor": "Navee",
+    "priceText": "21999,00 UAH",
+    "picture": "https://storage.googleapis.com/dr_bckt/cf4d67f9-58ec-11f1-80b8-0050568715c8.png",
+    "available": true
+  },
+  {
+    "name": "Зарядна станція EcoFlow DELTA 3 Max",
+    "vendor": "EcoFlow",
+    "priceText": "79999,00 UAH",
+    "picture": "https://storage.googleapis.com/dr_bckt/1b763c35-d56c-11f0-80aa-0050568715c8.png",
+    "available": true
+  },
+  {
+    "name": "Сонячна панель JW-HD108N 500W",
+    "vendor": "JOLYWOOD",
+    "priceText": "5300,00 UAH",
+    "picture": "",
+    "available": true
+  },
+  {
+    "name": "Автомобільна зарядна станція EcoFlow Alternator Charger",
+    "vendor": "EcoFlow",
+    "priceText": "10999,00 UAH",
+    "picture": "https://storage.googleapis.com/dr_bckt/3a7665ce-afe6-11f0-80a6-0050568715c8.jpg",
+    "available": true
+  },
+  {
+    "name": "Кабель для зєднання EcoFlow STREAM Parallel Cable",
+    "vendor": "EcoFlow",
+    "priceText": "1045,00 UAH",
+    "picture": "https://storage.googleapis.com/dr_bckt/29489c82-5f2b-11f1-80b8-0050568715c8.jpg",
+    "available": true
+  },
+  {
+    "name": "Літій-іонний акумулятор  Power Kits Battery 5120Wh - (EcoFlow)",
+    "vendor": "EcoFlow",
+    "priceText": "233999,00 UAH",
+    "picture": "https://storage.googleapis.com/dr_bckt/dae33e1a-b0d8-11f0-80a6-0050568715c8.jpg",
+    "available": true
+  },
+  {
+    "name": "Шолом Scooter Helmet (L)",
+    "vendor": "Navee",
+    "priceText": "1828,00 UAH",
+    "picture": "https://storage.googleapis.com/dr_bckt/6c1fee97-58ee-11f1-80b8-0050568715c8.png",
+    "available": true
+  },
+  {
+    "name": "Шолом Scooter Helmet (L)",
+    "vendor": "Navee",
+    "priceText": "1828,00 UAH",
+    "picture": "https://storage.googleapis.com/dr_bckt/6c1fee97-58ee-11f1-80b8-0050568715c8.png",
+    "available": true
+  },
+  {
+    "name": "Електросамокат Navee GT5 Pro",
+    "vendor": "Navee",
+    "priceText": "24999,00 UAH",
+    "picture": "https://storage.googleapis.com/dr_bckt/24becc8b-58ed-11f1-80b8-0050568715c8.png",
+    "available": true
+  },
+  {
+    "name": "Електросамокат Navee GT5 Pro",
+    "vendor": "Navee",
+    "priceText": "24999,00 UAH",
+    "picture": "https://storage.googleapis.com/dr_bckt/24becc8b-58ed-11f1-80b8-0050568715c8.png",
+    "available": true
+  },
+  {
+    "name": "Літій-іонний акумулятор Portable Air Conditioner-WAVE 2 Battery Pack(EcoFlow)",
+    "vendor": "EcoFlow",
+    "priceText": "55999,00 UAH",
+    "picture": "https://storage.googleapis.com/dr_bckt/e52ab139-aff1-11f0-80a6-0050568715c8.png",
     "available": true
   },
   {
