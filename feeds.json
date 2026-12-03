@@ -532,13 +532,6 @@
     "available": true
   },
   {
-    "name": "Кабель для зєднання EcoFlow STREAM Parallel Cable",
-    "vendor": "EcoFlow",
-    "priceText": "1045,00 UAH",
-    "picture": "https://storage.googleapis.com/dr_bckt/29489c82-5f2b-11f1-80b8-0050568715c8.jpg",
-    "available": true
-  },
-  {
     "name": "Сонячна панель JW-HD96N 460W",
     "vendor": "JOLYWOOD",
     "priceText": "4770,00 UAH",
@@ -837,6 +830,13 @@
     "vendor": "ZMM100-Combo1-EU</vendorCode>\n    <vendor>EcoFlow",
     "priceText": "135999 UAH",
     "picture": "https://b2b.robotics-distribution.com/content/images/39/67689547054681_+9f1e1b9d99.jpeg",
+    "available": true
+  },
+  {
+    "name": "<![CDATA[Комплект енергонезалежності EcoFlow Power Independence Kit (Без Батарей та генератора)]]>",
+    "vendor": "ZMM100-Combo3-EU</vendorCode>\n    <vendor>EcoFlow",
+    "priceText": "184999 UAH",
+    "picture": "https://b2b.robotics-distribution.com/content/images/41/54864415172774_+dc07017422.png",
     "available": true
   }
 ]
