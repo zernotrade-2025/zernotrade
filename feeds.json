@@ -266,6 +266,111 @@
     "available": true
   },
   {
+    "name": "Зарядний пристрій для екзоскелета Charging Hub",
+    "vendor": "Hypershell",
+    "priceText": "3127,00 UAH",
+    "picture": "https://storage.googleapis.com/dr_bckt/9d21c2d5-5902-11f1-80b8-0050568715c8.png",
+    "available": true
+  },
+  {
+    "name": "Смартфон RugOne Xever 8 Black (256 Gb)",
+    "vendor": "RugOne",
+    "priceText": "24999,00 UAH",
+    "picture": "https://storage.googleapis.com/dr_bckt/0a71c003-58ef-11f1-80b8-0050568715c8.jpeg",
+    "available": true
+  },
+  {
+    "name": "Електросамокат Navee ST5 Pro",
+    "vendor": "Navee",
+    "priceText": "39999,00 UAH",
+    "picture": "https://storage.googleapis.com/dr_bckt/c98dab6f-59c7-11f1-80b8-0050568715c8.png",
+    "available": true
+  },
+  {
+    "name": "Електросамокат Navee ST5 Pro",
+    "vendor": "Navee",
+    "priceText": "39999,00 UAH",
+    "picture": "https://storage.googleapis.com/dr_bckt/c98dab6f-59c7-11f1-80b8-0050568715c8.png",
+    "available": true
+  },
+  {
+    "name": "Інвертор гібридний EcoFlow PowerOcean Plus Hybrid Inverter-P3-20kW-DE",
+    "vendor": "EcoFlow",
+    "priceText": "251999,00 UAH",
+    "picture": "https://storage.googleapis.com/dr_bckt/e882aa67-087f-11f1-80ae-0050568715c8.jpg",
+    "available": true
+  },
+  {
+    "name": "Сонячна панель JW-HD96N 460W",
+    "vendor": "JOLYWOOD",
+    "priceText": "5300,00 UAH",
+    "picture": "",
+    "available": true
+  },
+  {
+    "name": "Смартфон RugOne Xever 7 Pro",
+    "vendor": "RugOne",
+    "priceText": "33999,00 UAH",
+    "picture": "https://storage.googleapis.com/dr_bckt/a8c34812-58ee-11f1-80b8-0050568715c8.jpg",
+    "available": true
+  },
+  {
+    "name": "Смартфон RugOne Xever 7 Pro",
+    "vendor": "RugOne",
+    "priceText": "33999,00 UAH",
+    "picture": "https://storage.googleapis.com/dr_bckt/a8c34812-58ee-11f1-80b8-0050568715c8.jpg",
+    "available": true
+  },
+  {
+    "name": "Сонячний капелюх EcoFlow Power Hat-М-L",
+    "vendor": "EcoFlow",
+    "priceText": "3504,00 UAH",
+    "picture": "https://storage.googleapis.com/dr_bckt/63cb81bc-aff1-11f0-80a6-0050568715c8.jpg",
+    "available": true
+  },
+  {
+    "name": "Екзоскелет Hypershell X PRO",
+    "vendor": "Hypershell",
+    "priceText": "58999,00 UAH",
+    "picture": "https://storage.googleapis.com/dr_bckt/2e249184-5901-11f1-80b8-0050568715c8.jpg",
+    "available": true
+  },
+  {
+    "name": "Зарядна портативна електростанція EcoFlow DELTA 3 EU (EcoFlow)",
+    "vendor": "EcoFlow",
+    "priceText": "52999,00 UAH",
+    "picture": "https://storage.googleapis.com/dr_bckt/cb1efccd-dc7e-11f0-80ab-0050568715c8.jpg",
+    "available": true
+  },
+  {
+    "name": "Шолом  Scooter Helmet (M)",
+    "vendor": "Navee",
+    "priceText": "1828,00 UAH",
+    "picture": "https://storage.googleapis.com/dr_bckt/6c1fefeb-58ee-11f1-80b8-0050568715c8.png",
+    "available": true
+  },
+  {
+    "name": "Шолом  Scooter Helmet (M)",
+    "vendor": "Navee",
+    "priceText": "1828,00 UAH",
+    "picture": "https://storage.googleapis.com/dr_bckt/6c1fefeb-58ee-11f1-80b8-0050568715c8.png",
+    "available": true
+  },
+  {
+    "name": "Дитячий шолом Kids Helmet",
+    "vendor": "Navee",
+    "priceText": "1340,00 UAH",
+    "picture": "https://storage.googleapis.com/dr_bckt/9d145149-58ed-11f1-80b8-0050568715c8.png",
+    "available": true
+  },
+  {
+    "name": "Дитячий шолом Kids Helmet",
+    "vendor": "Navee",
+    "priceText": "1340,00 UAH",
+    "picture": "https://storage.googleapis.com/dr_bckt/9d145149-58ed-11f1-80b8-0050568715c8.png",
+    "available": true
+  },
+  {
     "name": "Холодильник EcoFlow Glacier Classic 35L",
     "vendor": "EcoFlow",
     "priceText": "42999,00 UAH",
@@ -403,111 +508,6 @@
     "vendor": "EcoFlow",
     "priceText": "50999,00 UAH",
     "picture": "https://storage.googleapis.com/dr_bckt/5d77ecb4-5e95-11f1-80b8-0050568715c8.png",
-    "available": true
-  },
-  {
-    "name": "Зарядний пристрій для екзоскелета Charging Hub",
-    "vendor": "Hypershell",
-    "priceText": "3127,00 UAH",
-    "picture": "https://storage.googleapis.com/dr_bckt/9d21c2d5-5902-11f1-80b8-0050568715c8.png",
-    "available": true
-  },
-  {
-    "name": "Смартфон RugOne Xever 8 Black (256 Gb)",
-    "vendor": "RugOne",
-    "priceText": "24999,00 UAH",
-    "picture": "https://storage.googleapis.com/dr_bckt/0a71c003-58ef-11f1-80b8-0050568715c8.jpeg",
-    "available": true
-  },
-  {
-    "name": "Електросамокат Navee ST5 Pro",
-    "vendor": "Navee",
-    "priceText": "39999,00 UAH",
-    "picture": "https://storage.googleapis.com/dr_bckt/c98dab6f-59c7-11f1-80b8-0050568715c8.png",
-    "available": true
-  },
-  {
-    "name": "Електросамокат Navee ST5 Pro",
-    "vendor": "Navee",
-    "priceText": "39999,00 UAH",
-    "picture": "https://storage.googleapis.com/dr_bckt/c98dab6f-59c7-11f1-80b8-0050568715c8.png",
-    "available": true
-  },
-  {
-    "name": "Інвертор гібридний EcoFlow PowerOcean Plus Hybrid Inverter-P3-20kW-DE",
-    "vendor": "EcoFlow",
-    "priceText": "251999,00 UAH",
-    "picture": "https://storage.googleapis.com/dr_bckt/e882aa67-087f-11f1-80ae-0050568715c8.jpg",
-    "available": true
-  },
-  {
-    "name": "Сонячна панель JW-HD96N 460W",
-    "vendor": "JOLYWOOD",
-    "priceText": "5300,00 UAH",
-    "picture": "",
-    "available": true
-  },
-  {
-    "name": "Смартфон RugOne Xever 7 Pro",
-    "vendor": "RugOne",
-    "priceText": "33999,00 UAH",
-    "picture": "https://storage.googleapis.com/dr_bckt/a8c34812-58ee-11f1-80b8-0050568715c8.jpg",
-    "available": true
-  },
-  {
-    "name": "Смартфон RugOne Xever 7 Pro",
-    "vendor": "RugOne",
-    "priceText": "33999,00 UAH",
-    "picture": "https://storage.googleapis.com/dr_bckt/a8c34812-58ee-11f1-80b8-0050568715c8.jpg",
-    "available": true
-  },
-  {
-    "name": "Сонячний капелюх EcoFlow Power Hat-М-L",
-    "vendor": "EcoFlow",
-    "priceText": "3504,00 UAH",
-    "picture": "https://storage.googleapis.com/dr_bckt/63cb81bc-aff1-11f0-80a6-0050568715c8.jpg",
-    "available": true
-  },
-  {
-    "name": "Екзоскелет Hypershell X PRO",
-    "vendor": "Hypershell",
-    "priceText": "58999,00 UAH",
-    "picture": "https://storage.googleapis.com/dr_bckt/2e249184-5901-11f1-80b8-0050568715c8.jpg",
-    "available": true
-  },
-  {
-    "name": "Зарядна портативна електростанція EcoFlow DELTA 3 EU (EcoFlow)",
-    "vendor": "EcoFlow",
-    "priceText": "52999,00 UAH",
-    "picture": "https://storage.googleapis.com/dr_bckt/cb1efccd-dc7e-11f0-80ab-0050568715c8.jpg",
-    "available": true
-  },
-  {
-    "name": "Шолом  Scooter Helmet (M)",
-    "vendor": "Navee",
-    "priceText": "1828,00 UAH",
-    "picture": "https://storage.googleapis.com/dr_bckt/6c1fefeb-58ee-11f1-80b8-0050568715c8.png",
-    "available": true
-  },
-  {
-    "name": "Шолом  Scooter Helmet (M)",
-    "vendor": "Navee",
-    "priceText": "1828,00 UAH",
-    "picture": "https://storage.googleapis.com/dr_bckt/6c1fefeb-58ee-11f1-80b8-0050568715c8.png",
-    "available": true
-  },
-  {
-    "name": "Дитячий шолом Kids Helmet",
-    "vendor": "Navee",
-    "priceText": "1340,00 UAH",
-    "picture": "https://storage.googleapis.com/dr_bckt/9d145149-58ed-11f1-80b8-0050568715c8.png",
-    "available": true
-  },
-  {
-    "name": "Дитячий шолом Kids Helmet",
-    "vendor": "Navee",
-    "priceText": "1340,00 UAH",
-    "picture": "https://storage.googleapis.com/dr_bckt/9d145149-58ed-11f1-80b8-0050568715c8.png",
     "available": true
   },
   {
