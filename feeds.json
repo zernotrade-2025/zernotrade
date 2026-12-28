@@ -70,6 +70,13 @@
     "available": true
   },
   {
+    "name": "Зарядна портативна електростанція EcoFlow DELTA 3 Ultra Plus",
+    "vendor": "EcoFlow",
+    "priceText": "134999,00 UAH",
+    "picture": "https://storage.googleapis.com/dr_bckt/7eb02c0a-9fa5-11f1-80bf-0050568715c8.png",
+    "available": true
+  },
+  {
     "name": "Електросамокат Navee G5 Max",
     "vendor": "Navee",
     "priceText": "23999,00 UAH",
@@ -315,6 +322,13 @@
     "available": true
   },
   {
+    "name": "Зарядна станція EcoFlow TRAIL 300 DC",
+    "vendor": "EcoFlow",
+    "priceText": "11999,00 UAH",
+    "picture": "https://storage.googleapis.com/dr_bckt/1b763b17-d56c-11f0-80aa-0050568715c8.png",
+    "available": true
+  },
+  {
     "name": "Електросамокат Navee NT5 Max",
     "vendor": "Navee",
     "priceText": "33999,00 UAH",
@@ -382,6 +396,13 @@
     "vendor": "Navee",
     "priceText": "22999,00 UAH",
     "picture": "https://storage.googleapis.com/dr_bckt/d29bdbc5-58ec-11f1-80b8-0050568715c8.png",
+    "available": true
+  },
+  {
+    "name": "Додаткова батарея EcoFlow RIVER 3 EB300 Extra Battery",
+    "vendor": "EcoFlow",
+    "priceText": "12999,00 UAH",
+    "picture": "https://storage.googleapis.com/dr_bckt/73196d55-afef-11f0-80a6-0050568715c8.jpg",
     "available": true
   },
   {
@@ -816,27 +837,6 @@
     "vendor": "BDELTAMaxEB-US</vendorCode>\n    <vendor>EcoFlow",
     "priceText": "3443 UAH",
     "picture": "https://b2b.robotics-distribution.com/content/images/26/46060989327142_+1eb93d8c4b.jpeg",
-    "available": true
-  },
-  {
-    "name": "<![CDATA[Сумка EcoFlow DELTA Pro Bag]]>",
-    "vendor": "BDELTAPro</vendorCode>\n    <vendor>EcoFlow",
-    "priceText": "4242 UAH",
-    "picture": "https://b2b.robotics-distribution.com/content/images/27/79826678368912_+8760ef63a1.jpeg",
-    "available": true
-  },
-  {
-    "name": "<![CDATA[Адаптер DELTA Pro to Smart Generator]]>",
-    "vendor": "DELTAProTG</vendorCode>\n    <vendor>EcoFlow",
-    "priceText": "5472 UAH",
-    "picture": "https://b2b.robotics-distribution.com/content/images/30/56946747752248_+fcc112bdb8.jpeg",
-    "available": true
-  },
-  {
-    "name": "<![CDATA[Підводний дрон CHASING M2 PRO MAX з кабелем 200 м]]>",
-    "vendor": "M2 PRO MAX</vendorCode>\n    <vendor>CHASING",
-    "priceText": "397999 UAH",
-    "picture": "https://b2b.robotics-distribution.com/content/images/3/19792467054500_+13f5da03e8.png",
     "available": true
   }
 ]
